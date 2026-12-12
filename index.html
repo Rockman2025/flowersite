@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flower Catalog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Flower Catalog</h1>
+    <p class="subtitle">Browse flowers by growth cycle and indoor or outdoor placement.</p>
+    <nav id="category-filters" class="filters" aria-label="Flower categories">
+      <button type="button" class="filter-btn is-active" data-category="All" aria-pressed="true">All</button>
+      <button type="button" class="filter-btn" data-category="Perennial" aria-pressed="false">Perennial</button>
+      <button type="button" class="filter-btn" data-category="Annual" aria-pressed="false">Annual</button>
+      <button type="button" class="filter-btn" data-category="Indoors" aria-pressed="false">Indoors</button>
+      <button type="button" class="filter-btn" data-category="Outdoors" aria-pressed="false">Outdoors</button>
+    </nav>
+  </header>
+
+  <main class="catalog-main">
+    <p id="status-message" class="status" role="status">Loading flowers...</p>
+    <section id="flower-grid" class="flower-grid" aria-live="polite"></section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

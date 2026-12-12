@@ -1,32 +1,125 @@
-let flowers = [];
+const VALID_CATEGORIES = ["All", "Perennial", "Annual", "Indoors", "Outdoors"];
 
-async function initCatalog() {
-  const res = await fetch("./flowers.json");
-  flowers = await res.json();
-  renderFlowers("All");
+let allFlowers = [];
+let activeCategory = "All";
+
+const gridEl = document.getElementById("flower-grid");
+const statusEl = document.getElementById("status-message");
+const filterButtons = Array.from(document.querySelectorAll(".filter-btn"));
+
+function createBadge(text) {
+  const li = document.createElement("li");
+  li.className = "badge";
+  li.textContent = text;
+  return li;
 }
 
-function renderFlowers(selectedCategory) {
-  const grid = document.getElementById("flower-grid");
-  const filtered =
-    selectedCategory === "All"
-      ? flowers
-      : flowers.filter((f) => f.categories.includes(selectedCategory));
+function createCareRow(label, value) {
+  const li = document.createElement("li");
 
-  grid.innerHTML = filtered
-    .map(
-      (flower) => `
-      <article class="flower-card">
-        <h2>${flower.name}</h2>
-        <p class="categories">${flower.categories.join(" · ")}</p>
-        <p><strong>Sun:</strong> ${flower.sun}</p>
-        <p><strong>Water:</strong> ${flower.water}</p>
-        <p><strong>Blooms:</strong> ${flower.bloomTime}</p>
-        <p>${flower.notes}</p>
-      </article>
-    `
-    )
-    .join("");
+  const labelSpan = document.createElement("span");
+  labelSpan.className = "care-label";
+  labelSpan.textContent = `${label}: `;
+
+  const valueSpan = document.createElement("span");
+  valueSpan.className = "care-value";
+  valueSpan.textContent = value || "Not specified";
+
+  li.append(labelSpan, valueSpan);
+  return li;
+}
+
+function createFlowerCard(flower) {
+  const article = document.createElement("article");
+  article.className = "flower-card";
+
+  const title = document.createElement("h2");
+  title.textContent = flower.name || "Untitled Flower";
+
+  const badgeList = document.createElement("ul");
+  badgeList.className = "badge-list";
+  const categories = Array.isArray(flower.categories) ? flower.categories : [];
+  categories.forEach((cat) => badgeList.appendChild(createBadge(cat)));
+
+  const careList = document.createElement("ul");
+  careList.className = "care-list";
+  careList.append(
+    createCareRow("Sun", flower.sun),
+    createCareRow("Water", flower.water),
+    createCareRow("Blooms", flower.bloomTime)
+  );
+
+  article.append(title, badgeList, careList);
+
+  if (flower.notes) {
+    const notes = document.createElement("p");
+    notes.className = "notes";
+    notes.textContent = flower.notes;
+    article.appendChild(notes);
+  }
+
+  return article;
+}
+
+function setActiveButton(category) {
+  filterButtons.forEach((btn) => {
+    const isMatch = btn.dataset.category === category;
+    btn.classList.toggle("is-active", isMatch);
+    btn.setAttribute("aria-pressed", String(isMatch));
+  });
+}
+
+function renderCatalog() {
+  setActiveButton(activeCategory);
+
+  const matches =
+    activeCategory === "All"
+      ? allFlowers
+      : allFlowers.filter(
+          (flower) =>
+            Array.isArray(flower.categories) &&
+            flower.categories.includes(activeCategory)
+        );
+
+  gridEl.replaceChildren(...matches.map(createFlowerCard));
+
+  if (matches.length === 0) {
+    statusEl.textContent = `No flowers found in "${activeCategory}".`;
+  } else {
+    const label = activeCategory === "All" ? "all categories" : activeCategory;
+    statusEl.textContent = `Showing ${matches.length} flower(s) in ${label}.`;
+  }
+}
+
+function initFilters() {
+  filterButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const chosen = btn.dataset.category;
+      if (!VALID_CATEGORIES.includes(chosen)) return;
+      activeCategory = chosen;
+      renderCatalog();
+    });
+  });
+}
+
+async function initCatalog() {
+  initFilters();
+
+  try {
+    const response = await fetch("./flowers.json", { cache: "no-store" });
+    if (!response.ok) {
+      throw new Error(`HTTP ${response.status}`);
+    }
+    const data = await response.json();
+    if (!Array.isArray(data)) {
+      throw new Error("flowers.json must contain a JSON array.");
+    }
+    allFlowers = data;
+    renderCatalog();
+  } catch (err) {
+    statusEl.textContent = `Could not load flowers.json (${err.message}). If opening locally, run a local web server rather than file://.`;
+    statusEl.classList.add("error-text");
+  }
 }
 
 initCatalog();

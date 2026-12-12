@@ -1,0 +1,91 @@
+[
+  {
+    "id": "lavender",
+    "name": "English Lavender",
+    "categories": ["Perennial", "Outdoors"],
+    "sun": "Full sun",
+    "water": "Low once established",
+    "bloomTime": "Early to mid-summer",
+    "hardinessZones": {
+      "min": 5,
+      "max": 9,
+      "system": "USDA"
+    },
+    "soilPh": {
+      "min": 6.5,
+      "max": 7.5,
+      "notes": "Prefers sharp drainage; avoid heavy wet clay."
+    },
+    "height": {
+      "minInches": 18,
+      "maxInches": 36,
+      "display": "18-36 in (45-90 cm)"
+    },
+    "toxicity": {
+      "status": "Mildly toxic to pets if ingested in large amounts",
+      "affected": ["Cats", "Dogs", "Horses"],
+      "notes": "Essential compounds like linalool can cause mild GI upset."
+    },
+    "notes": "Fragrant purple spikes; trim back lightly after flowering."
+  },
+  {
+    "id": "peace-lily",
+    "name": "Peace Lily",
+    "categories": ["Perennial", "Indoors"],
+    "sun": "Low to medium indirect light",
+    "water": "Keep lightly moist",
+    "bloomTime": "Spring to summer",
+    "hardinessZones": {
+      "min": 11,
+      "max": 12,
+      "system": "USDA",
+      "notes": "Typically grown indoors in cooler zones."
+    },
+    "soilPh": {
+      "min": 5.8,
+      "max": 6.5,
+      "notes": "Likes rich, humus-heavy potting mix."
+    },
+    "height": {
+      "minInches": 16,
+      "maxInches": 48,
+      "display": "16-48 in (40-120 cm)"
+    },
+    "toxicity": {
+      "status": "Toxic to pets and humans if chewed/ingested",
+      "affected": ["Cats", "Dogs", "Humans"],
+      "notes": "Contains insoluble calcium oxalate crystals that irritate mouth and throat."
+    },
+    "notes": "Glossy foliage with white spathes; droops slightly when thirsty."
+  },
+  {
+    "id": "zinnia",
+    "name": "Zinnia",
+    "categories": ["Annual", "Outdoors"],
+    "sun": "Full sun",
+    "water": "Moderate",
+    "bloomTime": "Summer to first frost",
+    "hardinessZones": {
+      "min": 2,
+      "max": 11,
+      "system": "USDA",
+      "notes": "Grown as a warm-season annual in most climates."
+    },
+    "soilPh": {
+      "min": 5.5,
+      "max": 7.5,
+      "notes": "Tolerates wide range with good drainage."
+    },
+    "height": {
+      "minInches": 12,
+      "maxInches": 40,
+      "display": "12-40 in (30-100 cm)"
+    },
+    "toxicity": {
+      "status": "Generally non-toxic to cats, dogs, and horses",
+      "affected": [],
+      "notes": "Safe option for most garden beds."
+    },
+    "notes": "Fast-growing cut flower that attracts butterflies and pollinators."
+  }
+]

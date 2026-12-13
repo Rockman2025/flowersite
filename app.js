@@ -2,9 +2,12 @@ const VALID_CATEGORIES = ["All", "Perennial", "Annual", "Indoors", "Outdoors"];
 
 let allFlowers = [];
 let activeCategory = "All";
+let searchQuery = "";
 
 const gridEl = document.getElementById("flower-grid");
 const statusEl = document.getElementById("status-message");
+const searchInput = document.getElementById("flower-search");
+const clearSearchBtn = document.getElementById("clear-search");
 const filterButtons = Array.from(document.querySelectorAll(".filter-btn"));
 
 function createBadge(text) {
@@ -69,29 +72,61 @@ function setActiveButton(category) {
   });
 }
 
+function createSearchParams(rawQuery, category) {
+  return {
+    query: String(rawQuery || "").trim().toLowerCase(),
+    category: VALID_CATEGORIES.includes(category) ? category : "All"
+  };
+}
+
+function matchesSearch(flower, params) {
+  if (!params.query) return true;
+
+  const categoriesText = Array.isArray(flower.categories)
+    ? flower.categories.join(" ")
+    : "";
+
+  const searchable = [
+    flower.name,
+    flower.notes,
+    flower.sun,
+    flower.bloomTime,
+    categoriesText
+  ]
+    .filter(Boolean)
+    .join(" ")
+    .toLowerCase();
+
+  return searchable.includes(params.query);
+}
+
 function renderCatalog() {
   setActiveButton(activeCategory);
 
-  const matches =
-    activeCategory === "All"
-      ? allFlowers
-      : allFlowers.filter(
-          (flower) =>
-            Array.isArray(flower.categories) &&
-            flower.categories.includes(activeCategory)
-        );
+  const normalizedQuery = searchQuery.trim().toLowerCase();
+  const matches = allFlowers.filter((flower) => {
+    const categoryMatch =
+      activeCategory === "All" ||
+      (Array.isArray(flower.categories) &&
+        flower.categories.includes(activeCategory));
+
+    return categoryMatch && matchesSearch(flower, normalizedQuery);
+  });
 
   gridEl.replaceChildren(...matches.map(createFlowerCard));
 
+  const categoryLabel =
+    activeCategory === "All" ? "all categories" : activeCategory;
+  const searchSuffix = normalizedQuery ? ` matching "${searchQuery.trim()}"` : "";
+
   if (matches.length === 0) {
-    statusEl.textContent = `No flowers found in "${activeCategory}".`;
+    statusEl.textContent = `No flowers found in ${categoryLabel}${searchSuffix}.`;
   } else {
-    const label = activeCategory === "All" ? "all categories" : activeCategory;
-    statusEl.textContent = `Showing ${matches.length} flower(s) in ${label}.`;
+    statusEl.textContent = `Showing ${matches.length} flower(s) in ${categoryLabel}${searchSuffix}.`;
   }
 }
 
-function initFilters() {
+function initFiltersAndSearch() {
   filterButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
       const chosen = btn.dataset.category;
@@ -100,10 +135,22 @@ function initFilters() {
       renderCatalog();
     });
   });
+
+  searchInput.addEventListener("input", () => {
+    searchQuery = searchInput.value;
+    renderCatalog();
+  });
+
+  clearSearchBtn.addEventListener("click", () => {
+    searchQuery = "";
+    searchInput.value = "";
+    searchInput.focus();
+    renderCatalog();
+  });
 }
 
 async function initCatalog() {
-  initFilters();
+  initFiltersAndSearch();
 
   try {
     const response = await fetch("./flowers.json", { cache: "no-store" });

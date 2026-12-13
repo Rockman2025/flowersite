@@ -36,15 +36,6 @@
     "notes": "White flower trumpet."
   },
   {
-    "id": "lycoris-flowers",
-    "name": "Lycoris Flowers",
-    "categories": ["Perennial", "Outdoors"],
-    "sun": "Full sun to part shade",
-    "water": "Low to moderate; keep dry during summer dormancy",
-    "bloomTime": "Late summer to early autumn",
-    "notes": "Spider lilies that bloom before foliage emerges; bulbs are toxic if eaten."
-  },
-  {
     "id": "common-sunflower",
     "name": "Common Sunflower",
     "categories": ["Annual", "Outdoors"],
@@ -169,5 +160,104 @@
     "water": "Keep soil evenly moist; do not let sit in water",
     "bloomTime": "Spring",
     "notes": "Trumpet-shaped white flowers with strong fragrance; toxic to cats if ingested."
+  },
+  {
+    "id": "lycoris-radiata",
+    "name": "Red Spider Lily (Lycoris radiata)",
+    "categories": ["Perennial", "Outdoors"],
+    "sun": "Full sun to partial shade",
+    "water": "Moderate in active growth; dry during summer dormancy",
+    "bloomTime": "Late summer to early autumn",
+    "notes": "Vibrant coral-red blooms with long curved stamens on leafless stems; bulbs are toxic if ingested."
+  },
+  {
+    "id": "lycoris-aurea",
+    "name": "Golden Spider Lily (Lycoris aurea)",
+    "categories": ["Perennial", "Outdoors"],
+    "sun": "Full sun to partial shade",
+    "water": "Moderate when growing; keep drier while dormant",
+    "bloomTime": "Late summer to early autumn",
+    "notes": "Showy golden-yellow to orange spidery flowers; prefers mild climates and well-drained soil."
+  },
+  {
+    "id": "lycoris-squamigera",
+    "name": "Resurrection Lily (Lycoris squamigera)",
+    "categories": ["Perennial", "Outdoors"],
+    "sun": "Full sun to partial shade",
+    "water": "Moderate; allow drier soil during summer dormancy",
+    "bloomTime": "Late summer to early autumn",
+    "notes": "Also called magic lily; sends up pink-lavender trumpet blooms after spring leaves fade."
+  },
+  {
+    "id": "lycoris-albiflora",
+    "name": "White Spider Lily (Lycoris albiflora)",
+    "categories": ["Perennial", "Outdoors"],
+    "sun": "Full sun to partial shade",
+    "water": "Moderate during growth; dry during summer dormancy",
+    "bloomTime": "Late summer to early autumn",
+    "notes": "Delicate white to pale cream spidery blossoms; naturalizes gradually in well-drained beds."
+  },
+  {
+    "id": "african-foxglove",
+    "name": "African Foxglove",
+    "categories": ["Annual", "Outdoors"],
+    "sun": "Full sun to partial shade",
+    "water": "Moderate; keep soil evenly moist without waterlogging",
+    "bloomTime": "Late spring to early autumn",
+    "notes": "Tubular purple, pink, or white flowers on tall stems; grown as a warm-season annual."
+  },
+  {
+    "id": "african-daisy",
+    "name": "African Daisy",
+    "categories": ["Annual", "Outdoors"],
+    "sun": "Full sun",
+    "water": "Low to moderate; allow top soil to dry between waterings",
+    "bloomTime": "Spring to autumn",
+    "notes": "Bright daisy-like blooms in vivid colors; deadheading spent flowers extends blooming."
+  },
+  {
+    "id": "angelonia",
+    "name": "Angelonia",
+    "categories": ["Annual", "Outdoors"],
+    "sun": "Full sun",
+    "water": "Moderate; drought tolerant once established",
+    "bloomTime": "Late spring to first frost",
+    "notes": "Also known as summer snapdragon; holds up well in hot weather and sunny borders or containers."
+  },
+  {
+    "id": "amaryllis",
+    "name": "Amaryllis",
+    "categories": ["Perennial", "Indoors"],
+    "sun": "Bright indirect light",
+    "water": "Moderate when actively growing; reduce during winter rest",
+    "bloomTime": "Winter to spring (often forced indoors)",
+    "notes": "Large trumpet blooms on tall stalks from a bulb; toxic to pets and humans if eaten."
+  },
+  {
+    "id": "balsam",
+    "name": "Balsam",
+    "categories": ["Annual", "Outdoors"],
+    "sun": "Part shade to full sun",
+    "water": "Moderate; keep soil consistently moist",
+    "bloomTime": "Summer to first frost",
+    "notes": "Rose-like blooms along leafy stems; thrives in warm weather with steady moisture."
+  },
+  {
+    "id": "blue-floss",
+    "name": "Blue Floss",
+    "categories": ["Annual", "Outdoors"],
+    "sun": "Full sun to part shade",
+    "water": "Moderate; keep lightly moist",
+    "bloomTime": "Early summer to autumn",
+    "notes": "Soft, fluffy blue flower clusters (often sold as flossflower); great for edging and borders."
+  },
+  {
+    "id": "cardinal-flower",
+    "name": "Cardinal Flower",
+    "categories": ["Perennial", "Outdoors"],
+    "sun": "Full sun to part shade",
+    "water": "High; prefers consistently moist to wet soil",
+    "bloomTime": "Mid to late summer",
+    "notes": "Bright red spikes that draw hummingbirds; native perennial suited to damp garden spots."
   }
 ]

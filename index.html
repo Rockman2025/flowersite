@@ -5,12 +5,15 @@
   <!-- This lets us render on multiple devices, so if it's a phone it SHOULD scale properly. Tested and it DOES work on mobile. -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Flower Catalog</title>
+  <!-- References the style.css to build the page, buttons and flower cards, etc.-->
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="site-header">
     <h1>Flower Catalog</h1>
     <p class="subtitle">Browse flowers by growth cycle and indoor or outdoor placement.</p>
+
+    <!-- Filter buttons for the categories. -->
     <nav id="category-filters" class="filters" aria-label="Flower categories">
       <button type="button" class="filter-btn is-active" data-category="All" aria-pressed="true">All</button>
       <button type="button" class="filter-btn" data-category="Perennial" aria-pressed="false">Perennial</button>
@@ -21,10 +24,13 @@
   </header>
 
   <main class="catalog-main">
+    <!-- Says flowers are loading while readying site. -->
     <p id="status-message" class="status" role="status">Loading flowers...</p>
+    <!-- Where flower card grid is rendered. -->
     <section id="flower-grid" class="flower-grid" aria-live="polite"></section>
   </main>
 
+  <!-- Forces website to wait or defer until ready. -->
   <script src="app.js" defer></script>
 </body>
 </html>

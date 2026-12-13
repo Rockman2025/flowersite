@@ -25,5 +25,23 @@
     "water": "Moderate",
     "bloomTime": "Summer to first frost",
     "notes": "Fast-growing cut flower that attracts pollinators."
+  },
+   {
+    "id": "common sunflower",
+    "name": "Common Sunflower",
+    "categories": ["Annual", "Outdoors"],
+    "sun": "Full sun",
+    "water": "Heavy during initial growth, light after grown",
+    "bloomTime": "60-90 Days then remains of roughly 14 days",
+    "notes": "Bright Yellow Flower that tends to be large."
+  },
+   {
+    "id": "madonna lily",
+    "name": "Madonna Lily",
+    "categories": ["Perennial", "Outdoors"],
+    "sun": "Full sun to partial shade",
+    "water": "Keep moist but don't let it become waterlogged",
+    "bloomTime": "Several Weeks for once a year, typically late spring or early summer",
+    "notes": "White flower trumpet."
   }
 ]

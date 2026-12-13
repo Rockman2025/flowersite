@@ -1,3 +1,4 @@
+ /* Basically all the colors and values that we reference for the colors of other features in this. */
 :root {
   --bg: #CC5500;
   --surface: #E8E8E8;
@@ -10,12 +11,14 @@
   --radius: 12px;
 }
 
+/* Padding and border stuff */
 *,
 *::before,
 *::after {
   box-sizing: border-box;
 }
 
+/* Body, sets color of site and font stuff, etc. */
 body {
   margin: 0;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -24,6 +27,7 @@ body {
   line-height: 1.5;
 }
 
+/* Header */
 .site-header {
   max-width: 1120px;
   margin: 0 auto;
@@ -47,6 +51,7 @@ body {
   gap: 0.5rem;
 }
 
+/* Buttons for categories */
 .filter-btn {
   border: 1px solid var(--border);
   background: var(--surface);
@@ -63,12 +68,14 @@ body {
   border-color: var(--accent);
 }
 
+/* Shows which category button */
 .filter-btn.is-active {
   background: var(--accent);
   border-color: var(--accent);
   color: var(--accent-text);
 }
 
+/* Main Content area */
 .catalog-main {
   max-width: 1120px;
   margin: 0 auto;
@@ -81,12 +88,14 @@ body {
   font-size: 0.95rem;
 }
 
+/* Grid cards, took me a bit to do this one as this was among the first I tried. */
 .flower-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 1.25rem;
 }
 
+/* Flower Cards */
 .flower-card {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -103,6 +112,7 @@ body {
   font-size: 1.2rem;
 }
 
+/* Category tags for flower cards */
 .badge-list {
   display: flex;
   flex-wrap: wrap;
@@ -121,6 +131,7 @@ body {
   border-radius: 999px;
 }
 
+/* Renders the details that relate to each flower */
 .care-list {
   list-style: none;
   margin: 0;
@@ -139,6 +150,7 @@ body {
   color: var(--muted);
 }
 
+/* Notes for the flower, near the bottom so that it doesn't look crammed */
 .notes {
   margin: auto 0 0;
   padding-top: 0.65rem;
@@ -147,6 +159,7 @@ body {
   color: var(--muted);
 }
 
+/* Error text if it happens */
 .error-text {
   color: #9b2c2c;
 }

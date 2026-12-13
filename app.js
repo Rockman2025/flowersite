@@ -1,12 +1,16 @@
+// List of valid categories for flowers.
 const VALID_CATEGORIES = ["All", "Perennial", "Annual", "Indoors", "Outdoors"];
 
+// List of flowers and state
 let allFlowers = [];
 let activeCategory = "All";
 
+// DOM references
 const gridEl = document.getElementById("flower-grid");
 const statusEl = document.getElementById("status-message");
 const filterButtons = Array.from(document.querySelectorAll(".filter-btn"));
 
+// Builds category badge
 function createBadge(text) {
   const li = document.createElement("li");
   li.className = "badge";
@@ -14,6 +18,7 @@ function createBadge(text) {
   return li;
 }
 
+// Creates rows that show the details relating to the flower. Sun, water, etc.
 function createCareRow(label, value) {
   const li = document.createElement("li");
 
@@ -29,6 +34,7 @@ function createCareRow(label, value) {
   return li;
 }
 
+// Builds the flower card with all of it's elements
 function createFlowerCard(flower) {
   const article = document.createElement("article");
   article.className = "flower-card";
@@ -51,6 +57,7 @@ function createFlowerCard(flower) {
 
   article.append(title, badgeList, careList);
 
+  // Ensures that it only appends notes to the card if there is any notes for the flower entry, which it usually would, but 20 entries of the same flower with slight variations is a good reason to not have notes.
   if (flower.notes) {
     const notes = document.createElement("p");
     notes.className = "notes";
@@ -61,6 +68,7 @@ function createFlowerCard(flower) {
   return article;
 }
 
+// Updates CSS class and ARIA for category buttons
 function setActiveButton(category) {
   filterButtons.forEach((btn) => {
     const isMatch = btn.dataset.category === category;
@@ -69,6 +77,7 @@ function setActiveButton(category) {
   });
 }
 
+// Filters flowers by categories
 function renderCatalog() {
   setActiveButton(activeCategory);
 
@@ -81,6 +90,7 @@ function renderCatalog() {
             flower.categories.includes(activeCategory)
         );
 
+  // Replaces cards when needed
   gridEl.replaceChildren(...matches.map(createFlowerCard));
 
   if (matches.length === 0) {
@@ -91,6 +101,7 @@ function renderCatalog() {
   }
 }
 
+// Listeners for each category filter button
 function initFilters() {
   filterButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -102,9 +113,11 @@ function initFilters() {
   });
 }
 
+// Loads the flowers.json file to render all entries
 async function initCatalog() {
   initFilters();
 
+  // Ensures that JSON data updates properly and such as well as error handling for any invalid entries
   try {
     const response = await fetch("./flowers.json", { cache: "no-store" });
     if (!response.ok) {
@@ -122,4 +135,5 @@ async function initCatalog() {
   }
 }
 
+// The initial run and render of the website, otherwise it wouldn't load anything
 initCatalog();

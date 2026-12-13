@@ -27,15 +27,6 @@
     "notes": "Fast-growing cut flower that attracts pollinators."
   },
    {
-    "id": "common sunflower",
-    "name": "Common Sunflower",
-    "categories": ["Annual", "Outdoors"],
-    "sun": "Full sun",
-    "water": "Heavy during initial growth, light after grown",
-    "bloomTime": "60-90 Days then remains of roughly 14 days",
-    "notes": "Bright Yellow Flower that tends to be large."
-  },
-   {
     "id": "madonna lily",
     "name": "Madonna Lily",
     "categories": ["Perennial", "Outdoors"],
@@ -43,5 +34,140 @@
     "water": "Keep moist but don't let it become waterlogged",
     "bloomTime": "Several Weeks for once a year, typically late spring or early summer",
     "notes": "White flower trumpet."
+  },
+  {
+    "id": "lycoris-flowers",
+    "name": "Lycoris Flowers",
+    "categories": ["Perennial", "Outdoors"],
+    "sun": "Full sun to part shade",
+    "water": "Low to moderate; keep dry during summer dormancy",
+    "bloomTime": "Late summer to early autumn",
+    "notes": "Spider lilies that bloom before foliage emerges; bulbs are toxic if eaten."
+  },
+  {
+    "id": "common-sunflower",
+    "name": "Common Sunflower",
+    "categories": ["Annual", "Outdoors"],
+    "sun": "Full sun",
+    "water": "Moderate; drought tolerant once established",
+    "bloomTime": "Mid to late summer",
+    "notes": "Tall, fast-growing blooms from direct-sown seeds; supports bees and birds."
+  },
+  {
+    "id": "nightshade",
+    "name": "Nightshade",
+    "categories": ["Perennial", "Outdoors"],
+    "sun": "Full sun to part shade",
+    "water": "Moderate",
+    "bloomTime": "Summer to early autumn",
+    "notes": "Includes ornamental and wild species; berries and foliage of many varieties are toxic."
+  },
+  {
+    "id": "carnations",
+    "name": "Carnations",
+    "categories": ["Perennial", "Outdoors"],
+    "sun": "Full sun to part shade",
+    "water": "Moderate; allow top soil to dry slightly",
+    "bloomTime": "Late spring to summer",
+    "notes": "Ruffled, spicy-scented blooms; hardy perennials in suitable climates or grown as bedding plants."
+  },
+  {
+    "id": "marigold",
+    "name": "Marigold",
+    "categories": ["Annual", "Outdoors"],
+    "sun": "Full sun",
+    "water": "Moderate",
+    "bloomTime": "Spring to first frost",
+    "notes": "Bright gold and orange flowers; easy to grow in garden beds and containers."
+  },
+  {
+    "id": "daylilies",
+    "name": "Daylilies",
+    "categories": ["Perennial", "Outdoors"],
+    "sun": "Full sun to part shade",
+    "water": "Moderate; drought tolerant once established",
+    "bloomTime": "Late spring to mid-summer",
+    "notes": "Each blossom opens for a single day, with new buds opening over weeks."
+  },
+  {
+    "id": "poppy-flower",
+    "name": "Poppy Flower",
+    "categories": ["Annual", "Outdoors"],
+    "sun": "Full sun",
+    "water": "Low to moderate",
+    "bloomTime": "Late spring to early summer",
+    "notes": "Paper-thin petals on slender stems; thrives in cool spring weather and well-drained soil."
+  },
+  {
+    "id": "sacred-lotus",
+    "name": "Sacred Lotus",
+    "categories": ["Perennial", "Outdoors"],
+    "sun": "Full sun",
+    "water": "Aquatic; grown in ponds or water containers",
+    "bloomTime": "Mid to late summer",
+    "notes": "Water-repellent leaves and large blooms rising above the water surface."
+  },
+  {
+    "id": "snow-drop-flower",
+    "name": "Snow Drop Flower",
+    "categories": ["Perennial", "Outdoors"],
+    "sun": "Part shade to full sun under deciduous trees",
+    "water": "Moderate in spring; low in summer dormancy",
+    "bloomTime": "Late winter to early spring",
+    "notes": "Early-spring bulb with nodding white blossoms that often push through late snow."
+  },
+  {
+    "id": "honeysuckle",
+    "name": "Honeysuckle",
+    "categories": ["Perennial", "Outdoors"],
+    "sun": "Full sun to part shade",
+    "water": "Moderate",
+    "bloomTime": "Late spring to mid-summer",
+    "notes": "Fragrant tubular flowers that attract hummingbirds and pollinators; check local invasiveness rules."
+  },
+  {
+    "id": "begonia",
+    "name": "Begonia",
+    "categories": ["Perennial", "Indoors"],
+    "sun": "Bright indirect light",
+    "water": "Keep evenly moist without waterlogging",
+    "bloomTime": "Spring through autumn (often year-round indoors)",
+    "notes": "Grown indoors or as seasonal outdoor bedding depending on variety and climate."
+  },
+  {
+    "id": "iris",
+    "name": "Iris",
+    "categories": ["Perennial", "Outdoors"],
+    "sun": "Full sun to light shade",
+    "water": "Moderate; avoid soggy soil",
+    "bloomTime": "Mid to late spring",
+    "notes": "Distinctive upright standards and drooping falls; grown from rhizomes or bulbs."
+  },
+  {
+    "id": "poinsettia",
+    "name": "Poinsettia",
+    "categories": ["Perennial", "Indoors"],
+    "sun": "Bright indirect light",
+    "water": "Water when top inch of soil feels dry; drain excess",
+    "bloomTime": "Late autumn to winter",
+    "notes": "Colorful bracts are modified leaves; perennial tropical shrub kept as a houseplant."
+  },
+  {
+    "id": "azalea",
+    "name": "Azalea",
+    "categories": ["Perennial", "Outdoors"],
+    "sun": "Part shade to dappled sun",
+    "water": "Consistent moisture in acidic, well-drained soil",
+    "bloomTime": "Spring",
+    "notes": "Showy clusters of blooms on woody shrubs; prefers acidic soil."
+  },
+  {
+    "id": "easter-lily",
+    "name": "Easter Lily",
+    "categories": ["Perennial", "Indoors"],
+    "sun": "Bright indirect light",
+    "water": "Keep soil evenly moist; do not let sit in water",
+    "bloomTime": "Spring",
+    "notes": "Trumpet-shaped white flowers with strong fragrance; toxic to cats if ingested."
   }
 ]

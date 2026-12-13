@@ -9,27 +9,14 @@
 <body>
   <header class="site-header">
     <h1>Flower Catalog</h1>
-    <p class="subtitle">Browse flowers by growth cycle, indoor or outdoor placement, or search by name.</p>
-    <div class="controls-bar">
-      <nav id="category-filters" class="filters" aria-label="Flower categories">
-        <button type="button" class="filter-btn is-active" data-category="All" aria-pressed="true">All</button>
-        <button type="button" class="filter-btn" data-category="Perennial" aria-pressed="false">Perennial</button>
-        <button type="button" class="filter-btn" data-category="Annual" aria-pressed="false">Annual</button>
-        <button type="button" class="filter-btn" data-category="Indoors" aria-pressed="false">Indoors</button>
-        <button type="button" class="filter-btn" data-category="Outdoors" aria-pressed="false">Outdoors</button>
-      </nav>
-      <div class="search-box">
-        <label for="flower-search" class="visually-hidden">Search flowers</label>
-        <input
-          id="flower-search"
-          type="search"
-          class="search-input"
-          placeholder="Search flowers..."
-          autocomplete="off"
-        />
-        <button type="button" id="clear-search" class="clear-btn" aria-label="Clear search">Clear</button>
-      </div>
-    </div>
+    <p class="subtitle">Browse flowers by growth cycle and indoor or outdoor placement.</p>
+    <nav id="category-filters" class="filters" aria-label="Flower categories">
+      <button type="button" class="filter-btn is-active" data-category="All" aria-pressed="true">All</button>
+      <button type="button" class="filter-btn" data-category="Perennial" aria-pressed="false">Perennial</button>
+      <button type="button" class="filter-btn" data-category="Annual" aria-pressed="false">Annual</button>
+      <button type="button" class="filter-btn" data-category="Indoors" aria-pressed="false">Indoors</button>
+      <button type="button" class="filter-btn" data-category="Outdoors" aria-pressed="false">Outdoors</button>
+    </nav>
   </header>
 
   <main class="catalog-main">
